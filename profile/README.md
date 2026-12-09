@@ -13,6 +13,12 @@ Linkkejä
 
 ## Hankkeet
 
+### CRA-OT – Teollisuuden automaatiolaitteiden kyberturvallisuuden teknisen arvioinnin esiselvitys (1.1.2027-31.12.2027)
+
+Esiselvityksen päätavoite on kehittää ja alustavasti validoida loppukäyttäjän todentamismalli automaatiolaitteen kyberturvallisuusominaisuuksille ja määrittää sen pohjalta laajemman menetelmäkehityshankkeen sisältö.
+
+Rahoittaja: Ulla Tuomisen säätiö
+
 ###  Kultti – Kyberturvallisuuden ja tietoturvakulttuurin kehittäminen pk-yrityksissä (1.9.2026 – 31.12.2027)
 
 Kultti-hanke keskittyy pk-yritysten kyberturvallisuuden ja tietoturvakulttuurin kehittämiseen. Hankkeen tavoitteena on auttaa yrityksiä siirtymään kyberturvallisuuden nykytilan arvioinnista kohti käytännön kehittämistä, jatkuvaa parantamista ja osaksi liiketoiminnan johtamista.
